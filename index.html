@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Новогодний квест</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #111;
+    color: white;
+    padding: 20px;
+    margin: 0;
+  }
+  h1 {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+  }
+  p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+  }
+  button {
+    display: block;
+    width: 80%;
+    max-width: 300px;
+    margin: 10px auto;
+    padding: 15px;
+    font-size: 1.2em;
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+    transition: transform 0.1s;
+  }
+  button:active {
+    transform: scale(0.95);
+  }
+  .wrong {
+    color: red;
+    font-size: 1.5em;
+    margin-top: 20px;
+  }
+  .right {
+    color: lime;
+    font-size: 1.5em;
+    margin-top: 20px;
+  }
+</style>
+</head>
+<body>
+
+<h1>🎄  ЗАДАНИЕ 5 — ФИНАЛЬНОЕ ЗАКЛИНАНИЕ
+«Вы почти у цели. Осталось последнее испытание…» 🎄</h1>
+<p><strong>Вопрос:</strong>
+
+
+Что нужно сделать, чтобы Новый год был удачным? </p>
+
+<button style="background:#333; color:white;" onclick="checkAnswer('a')">Загадать желание</button>
+<button style="background:#555; color:white;" onclick="checkAnswer('b')">Встретить с близкими</button>
+<button style="background:#777; color:white;" onclick="checkAnswer('c')">Верить в чудо</button>
+<button style="background:#999; color:white;" onclick="checkAnswer('d')">Все перечисленное</button>
+
+<div id="result"></div>
+
+<script>
+function checkAnswer(answer) {
+    const result = document.getElementById("result");
+
+    if (answer === 'd') {
+        result.innerHTML = "<div class='right'>✅ УРА «Дух Квартиры доволен. Праздник спасён 🍾 ПОЗДРАВЛЯЮ ТЕБЯ Зариша с новым годом!!!!!!!!! 🎁</div>";
+    } else {
+        result.innerHTML = "<div class='wrong'>❌ Неправильно! Попробуй ещё раз</div>";
+    }
+}
+</script>
+
+</body>
+</html>
